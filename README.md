@@ -123,5 +123,4 @@ I'm open to:
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1023-173X)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:engineermuhammadaliraza@gmail.com)
 
-## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=muhammadaliraza-cpu&theme=highcontrast&hide_border=true&count_private=true)
+
